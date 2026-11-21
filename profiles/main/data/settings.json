@@ -8,7 +8,6 @@
     "hexeditor.inspectorType": "aside",
     "python.defaultInterpreterPath": "c:\\Users\\idosw\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
     "editor.maxTokenizationLineLength": 200000,
-    // "editor.formatOnSave": true,
     "[typescriptreact]": {
         "editor.defaultFormatter": "vscode.typescript-language-features"
     },
@@ -16,11 +15,9 @@
     "git.autofetch": true,
     "[c]": {
         "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
-        // "editor.formatOnSave": true
     },
     "[cpp]": {
         "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
-        // "editor.formatOnSave": true
     },
     "clang-format.executable": "clang-format",
     "clang-format.style": "file",
@@ -101,5 +98,9 @@
         "snippets",
         "tasks",
         "uiState",
-    ]
+    ],
+    "[zig]": {
+        "editor.formatOnSave": false,
+    },
+    "zig.zls.enabled": "on",
 }
