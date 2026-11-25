@@ -445,41 +445,9 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   ode-lens.hexCalculator.showInDebug\"},{\"when\":\"debugType ==
   'lldb'\"},{\"when\":\"debugType ==
   'lldb'\"}]},{\"id\":\"workbench.view.extensions\",\"themeIcon\":{\"id\":\"ext\
-  ensions-view-icon\"},\"name\":\"Extensions\",\"isBuiltin\":true,\"views\":[{\
-  \"when\":\"defaultExtensionViews && extensionsGalleryStatus == 'accessDenied'
-  || defaultExtensionViews && extensionsGalleryStatus == 'requiresSignIn' ||
-  searchMarketplaceExtensions && extensionsGalleryStatus == 'accessDenied' ||
-  searchMarketplaceExtensions && extensionsGalleryStatus ==
-  'requiresSignIn'\"},{\"when\":\"defaultExtensionViews\"},{\"when\":\"searchEx\
-  tensionUpdates ||
-  searchOutdatedExtensions\"},{\"when\":\"recommendedExtensions &&
-  workbenchState != 'empty'\"},{\"when\":\"defaultExtensionViews && hasGallery
-  && !hasInstalledExtensions\"},{\"when\":\"searchExtensionUpdates ||
-  searchRecentlyUpdatedExtensions\"},{\"when\":\"recommendedExtensions\"},{\"wh\
-  en\":\"defaultExtensionViews && hasGallery &&
-  !config.extensions.showRecommendationsOnlyOnDemand &&
-  !sortByUpdateDate\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledExtensions\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledMcpServers && !chatSetupDisabledInWorkspace && !chatSetupHidden &&
-  !config.chat.disableAIFeatures\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledExtensions\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledAgentPlugins && !chatSetupDisabledInWorkspace &&
-  !chatSetupHidden\"},{\"when\":\"hasGallery &&
-  searchMarketplaceExtensions\"},{\"when\":\"installedExtensions ||
-  searchInstalledExtensions\"},{\"when\":\"searchEnabledExtensions\"},{\"when\":\
-  \"searchDisabledExtensions\"},{\"when\":\"searchBuiltInExtensions\"},{\"when\
-  \":\"searchWorkspaceUnsupportedExtensions\"},{\"when\":\"builtInExtensions\"}\
-  ,{\"when\":\"builtInExtensions\"},{\"when\":\"builtInExtensions\"},{\"when\":\
-  \"searchUnsupportedWorkspaceExtensions\"},{\"when\":\"searchUnsupportedWorksp\
-  aceExtensions\"},{\"when\":\"searchUnsupportedWorkspaceExtensions &&
-  virtualWorkspace\"},{\"when\":\"searchUnsupportedWorkspaceExtensions &&
-  virtualWorkspace\"},{\"when\":\"searchDeprecatedExtensions\"},{\"when\":\"sea\
-  rchRestartRequiredExtensions\"},{\"when\":\"searchAgentPlugins &&
-  !chatSetupDisabledInWorkspace &&
-  !chatSetupHidden\"},{\"when\":\"searchMcpServers &&
-  !chatSetupDisabledInWorkspace && !chatSetupHidden &&
-  !config.chat.disableAIFeatures\"}]},{\"id\":\"workbench.view.remote\",\"theme\
-  Icon\":{\"id\":\"remote-explorer-view-icon\"},\"name\":\"Remote
+  ensions-view-icon\"},\"name\":\"Extensions\",\"isBuiltin\":true,\"views\":[]}\
+  ,{\"id\":\"workbench.view.remote\",\"themeIcon\":{\"id\":\"remote-explorer-vi\
+  ew-icon\"},\"name\":\"Remote
   Explorer\",\"isBuiltin\":true,\"views\":[{\"when\":\"true\"}]},{\"id\":\"work\
   bench.view.chat.sessions\",\"name\":\"Agent
   Sessions\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.test\",\"t\
@@ -522,10 +490,10 @@ workbench.auxiliarybar.placeholderPanels: '[{"id":"workbench.panel.output","them
   !chatAccountPolicyGateActive || !chatAccountPolicyGateActive &&
   !chatSetupDisabledInWorkspace && !chatSetupHidden &&
   !config.chat.disableAIFeatures"},{"when":"managedSettingsUpdateRequired"}]}]'
-workbench.auxiliaryBar.size: "1159"
+workbench.auxiliaryBar.size: "1198"
 workbench.chat.hideMovedChatWelcomeView: "true"
 workbench.chat.hideWelcomeView: "true"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["lldb.disassembly",true],["yaml",true],["cuda-cpp",true],["cpp",true],["ignore",true],["makefile",true],["markdown",true],["c",true],["jsonc",true],["json",true],["plaintext",true],["zig",true]]'
+workbench.editor.languageDetectionOpenedLanguages.global: '[["cuda-cpp",true],["ignore",true],["makefile",true],["markdown",true],["jsonc",true],["json",true],["zig",true],["xml",true],["yaml",true],["c",true],["plaintext",true],["cpp",true]]'
 workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":true},{"id":"timeline","isHidden":false},{"id":"workbench.explorer.openEditorsView","isHidden":false},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"npm","isHidden":true},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"solutionExplorer","isHidden":false},{"id":"asm-code-lens.calcview-explorer","isHidden":false},{"id":"memory-view.memoryView","isHidden":false},{"id":"rtos-views.rtos","isHidden":false},{"id":"pokemonView","isHidden":false},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"makefile.outline","isHidden":false},{"id":"claudeVSCodeSidebarSecondary","isHidden":false},{"id":"claudeVSCodeSidebar","isHidden":false},{"id":"claudeVSCodeSessionsList","isHidden":false}]'
 workbench.grid.size: '{"height":768,"width":1024}'
 workbench.newDefaultThemeNotification: "true"
@@ -543,7 +511,7 @@ workbench.panel.placeholderPanels: '[{"id":"workbench.panel.testResults","themeI
 workbench.panel.repl.hidden: '[{"id":"workbench.panel.repl.view","isHidden":false,"order":1},{"id":"terminal","isHidden":false,"order":0}]'
 workbench.panel.size: "570"
 workbench.scm.views.state.hidden: '[{"id":"workbench.scm.repositories","isHidden":false},{"id":"workbench.scm","isHidden":false},{"id":"workbench.scm.history","isHidden":false}]'
-workbench.sideBar.size: "427"
+workbench.sideBar.size: "292"
 workbench.statusbar.hidden: '["status.workspaceTrust.1707564432218","status.workspaceTrust.e7e91ef7e818dcee293e490bf360a6fd","GitHub.copilot.status","chat.statusBarEntry","status.host","status.scm.0","status.scm.1","status.problems","status.editor.indentation","status.editor.eol","status.languageStatus","status.notifications"]'
 workbench.telemetryOptOutShown: "true"
 workbench.view.chat.sessions.state.hidden: '[{"id":"workbench.view.chat.sessions.local","isHidden":false},{"id":"workbench.view.chat.sessions.gettingStarted","isHidden":false},{"id":"workbench.view.chat.sessions.copilot-cloud-agent","isHidden":false},{"id":"codex-placeholder","isHidden":false},{"id":"copilot-agents-placeholder","isHidden":false},{"id":"workbench.view.chat.sessions.copilotcli","isHidden":false}]'
