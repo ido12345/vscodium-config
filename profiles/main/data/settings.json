@@ -58,6 +58,7 @@
     "editor.inlayHints.enabled": "offUnlessPressed",
     "clangd.arguments": [
         "--header-insertion=never",
+        "--query-driver=C:/msys64/ucrt64/bin/gcc.exe",
     ],
     "clangd.fallbackFlags": [
         "-ferror-limit=0"
@@ -99,6 +100,7 @@
         "tasks",
         "uiState",
     ],
+    "syncSettings.keybindingsPerPlatform": false,
     "[zig]": {
         "editor.formatOnSave": false,
     },
